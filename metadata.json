@@ -1,0 +1,6 @@
+{
+  "name": "SIM-RW",
+  "description": "Sistem Informasi Manajemen RW (SIM-RW) - Portal Informasi, Iuran Bulanan, dan Layanan Mandiri Warga Digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
